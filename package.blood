@@ -1,0 +1,5 @@
+Package {
+    name: "claude_mem_blood"
+    version: "0.1.0"
+    entry: "claude_mem_blood.main"
+}
